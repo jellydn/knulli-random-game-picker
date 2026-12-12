@@ -3,7 +3,7 @@ module github.com/jellydn/knulli-random-game-picker
 go 1.26.0
 
 require (
-	github.com/BrandonKowalski/gabagool/v2 v2.26.6
+	github.com/BrandonKowalski/gabagool/v2 v2.31.0
 	github.com/veandco/go-sdl2 v0.4.40
 )
 
